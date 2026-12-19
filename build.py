@@ -36,7 +36,7 @@ def main() -> None:
         for a, m, w, f in ((0.45, 0.16, 0.09, 24), (1.0, 0.5, 0.13, 20), (0.6, 0.85, 0.1, 28))
     )
     for name, c in THEMES.items():
-        (HERE / f"assets/hero-{name}.svg").write_text(hero(c, wave), encoding="utf-8")
+        (HERE / f"assets/signal-{name}.svg").write_text(hero(c, wave), encoding="utf-8")
 
 
 if __name__ == "__main__":

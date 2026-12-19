@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Akhilesh Nanda, above a single vibrating string that carries a signal">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
+  <img src="assets/signal-light.svg" width="100%" alt="Akhilesh Nanda, above a single vibrating string that carries a signal">
 </picture>
 
 **Frontend lead and AI builder in Bangalore.** I design interfaces and build the AI systems behind them. At work, I lead a five-person team on a fintech platform used by 1,000+ banking agents.
