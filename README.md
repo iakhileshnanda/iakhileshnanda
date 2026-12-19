@@ -3,19 +3,11 @@
   <img src="assets/heartbeat-light.svg" width="100%" alt="Akhilesh Nanda, above a beating heartbeat line">
 </picture>
 
-**Full-stack engineer and tech lead in Bangalore.** For seven years I've built products end to end: the interface, the services behind it and the cloud it runs on. These days there's usually an LLM in there too.
+**Full-stack engineer and AI builder.** I build products end to end: the interface, the services behind it and the cloud it runs on. These days there's usually an LLM in there too.
 
 [**See my portfolio →**](https://akhileshnanda.maya-ai.dev) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/theakhileshnanda) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/theakhileshnanda)
 
-## At work
-
-I lead a five-engineer team at Trustt, on a fintech platform used by 1,000+ banking agents.
-
-- **Built an engineering platform end to end:** React, Node.js and Spring Boot on Amazon EKS. It connects an LLM workflow to Jira through MCP to help manage releases.
-- **Made AI coding a team habit:** a shared prompt and rule framework that sped up feature delivery by about 35%.
-- **Kept production calm:** average incident resolution went from 48 hours to under 12.
-
-## After hours
+## Things I've built
 
 **[Maya MIRO](https://github.com/iakhileshnanda/maya-miro)**: give it an earnings report, and hundreds of AI investors argue about it on a simulated social network. You get the crowd's verdict. My extended fork of [MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline).
 <br><sub>Python · Neo4j · NVIDIA NIM</sub>
