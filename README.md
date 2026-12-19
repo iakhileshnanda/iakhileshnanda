@@ -12,6 +12,9 @@
 **[NSE Research](https://github.com/iakhileshnanda/nse-research)**: a research and paper-trading platform for Indian stocks that has to prove its ideas before it trusts them. The code is private; the page shows how it works.
 <br><sub>Python · FastAPI · React · Claude</sub>
 
+**[Engram](https://github.com/iakhileshnanda/engram)**: a long-term memory for AI coding assistants. It keeps your bugs, decisions and lessons on your own machine, and finds them by meaning.
+<br><sub>Python · MCP · ChromaDB · SQLite</sub>
+
 **[Maya MIRO](https://github.com/iakhileshnanda/maya-miro)**: give it an earnings report, and hundreds of AI investors argue about it on a simulated social network. You get the crowd's verdict. My extended fork of [MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline).
 <br><sub>Python · Neo4j · NVIDIA NIM</sub>
 
